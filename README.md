@@ -2,6 +2,8 @@
 
 <img src="assets/logo.png" alt="Tume AI" width="96" align="right">
 
+[![mcptry](https://mcptry.com/badge/ai.tume/energy-data)](https://mcptry.com/servers/ai.tume/energy-data)
+
 Tume AI gives AI assistants read-only access to energy market data through one hosted [Model Context Protocol](https://modelcontextprotocol.io) server:
 
 - Wholesale power prices, load, generation and fuel mix for ERCOT, PJM, NYISO, CAISO, MISO, SPP, ISO-NE and Ontario (IESO)
