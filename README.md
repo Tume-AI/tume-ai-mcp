@@ -6,7 +6,7 @@ Tume AI gives AI assistants read-only access to energy market data through one h
 
 - Wholesale power prices, load, generation and fuel mix for ERCOT, PJM, NYISO, CAISO, MISO, SPP, ISO-NE and Ontario (IESO)
 - US-wide and global datasets, including EIA data and interconnection queues
-- Regulatory dockets from FERC and state commissions
+- Regulatory dockets from FERC and the utility commissions of 35 states and Washington, DC
 - Solar and wind generation profiles, weather history and forecasts
 
 Queries are SELECT-only and validated before they run. The server reports the current catalogue, so new markets and datasets appear without a client update.
@@ -15,7 +15,7 @@ Queries are SELECT-only and validated before they run. The server reports the cu
 
 ## Sign in
 
-The server uses OAuth. Your client opens a Tume AI sign-in page the first time it connects; you need a Tume AI account from [tume.ai](https://tume.ai). There is no API key to copy.
+The server uses OAuth. Clients can connect and list the tools without signing in; the first tool call opens a Tume AI sign-in page. You need a Tume AI account from [tume.ai](https://tume.ai). There is no API key to copy.
 
 ## Connect
 
